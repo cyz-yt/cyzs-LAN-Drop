@@ -8,7 +8,7 @@ No USB stick, no cloud, no shared folders and no fiddling with network settings.
 
 **[Download the latest version](https://github.com/cyz-yt/cyzs-LAN-Drop/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/landrop.php)
 
-Current version: **1.0**
+Current version: **1.0.1**
 
 ## What it does
 
@@ -45,7 +45,7 @@ Current version: **1.0**
 
 ## Installing
 
-Download `LanDrop-1.0-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-LAN-Drop/releases/latest) and run it on both computers. Setup needs admin rights once, to let LAN Drop through Windows Firewall (the rule is removed when you uninstall). It can also add LAN Drop to the **Send to** menu, and install OrkaPlayer, OrkaNote, OrkaPaint and cyz's ISO Creator for you.
+Download `LanDrop-1.0.1-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-LAN-Drop/releases/latest) and run it on both computers. Setup needs admin rights once, to let LAN Drop through Windows Firewall (the rule is removed when you uninstall). It can also add LAN Drop to the **Send to** menu, and install OrkaPlayer, OrkaNote, OrkaPaint and cyz's ISO Creator for you.
 
 Windows may say "Windows protected your PC" because the installer is not code-signed - click **More info**, then **Run anyway**.
 

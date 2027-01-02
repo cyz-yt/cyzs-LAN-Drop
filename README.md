@@ -54,11 +54,17 @@ Current version: **1.1**
 
 ## Installing
 
-Download `LanDrop-1.1-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-LAN-Drop/releases/latest) and run it on both computers (a phone needs nothing). Setup needs admin rights once, to let LAN Drop through Windows Firewall (the rule is removed when you uninstall). It can also add LAN Drop to the **Send to** menu, and install OrkaPlayer, OrkaNote, OrkaPaint and cyz's ISO Creator for you.
+1. Download `LanDrop-1.1-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-LAN-Drop/releases/latest).
+2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
+3. Do the same on the other computer (a phone needs nothing). Setup needs admin rights once, to let LAN Drop through Windows Firewall (the rule is removed when you uninstall). It can also add LAN Drop to the **Send to** menu and install my other programs for you.
 
-Windows may say "Windows protected your PC" because the installer is not code-signed - click **More info**, then **Run anyway**.
+**Requirements:** Windows 7 SP1 or newer and .NET Framework 4.7.2 or newer. Windows 10 and 11 already have it. Both computers (or the computer and the phone) have to be on the same network.
 
-Needs Windows 7 SP1 or newer with .NET Framework 4.7.2 (already there on Windows 10 and 11), and both computers (or the computer and the phone) on the same network.
+## What goes online
+
+- **Update check:** each time LAN Drop starts, it reads a small version file from the website in the background. A new version is downloaded only from this GitHub page, only after you say yes, and only runs when its SHA-256 matches. *Settings > Updates*
+
+Your files, text and codes never go online, and there are no problem reports.
 
 ## Changes in 1.1
 
@@ -67,14 +73,26 @@ Needs Windows 7 SP1 or newer with .NET Framework 4.7.2 (already there on Windows
 - A broken connection goes on from the same place instead of starting again (both computers need 1.1).
 - LAN Drop names the firewall that may be blocking the phone, and shows which program to let through.
 
+## Changes in 1.0.1
+
+- Update everything: one window lists the new versions of all my programs on the computer.
+- Quiet updates are a choice now, in Settings > Updates.
+
+Older versions are on the [Releases](https://github.com/cyz-yt/cyzs-LAN-Drop/releases) page.
+
 ## Privacy
 
 cyz's LAN Drop has no account, no ads and no tracking, and your files never go through the internet. What it does on the network and how to turn the update check off is in [PRIVACY.md](PRIVACY.md).
+
+## Built with
+
+- VB.NET and Windows Forms on .NET Framework 4.7.2
+- No libraries from outside .NET - the encryption, the QR code and the phone page are done in LAN Drop itself.
 
 ## More from the same author
 
 - [OrkaPlayer](https://github.com/cyz-yt/OrkaPlayer): a media player with lyrics that sing along, karaoke, radio, TV and podcasts.
 - [OrkaNote](https://github.com/cyz-yt/OrkaNote): a Notepad for Windows with tabs that come back, colours for code, Run (F9) for scripts and a dark theme.
 - [OrkaPaint](https://github.com/cyz-yt/OrkaPaint): a drawing program for Windows - a bit more than plain Paint, with layers, selections and effects.
-- [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - a plain disc or a bootable one - and burns it to a CD, DVD or Blu-ray.
 - [OrkaLinux](https://github.com/cyz-yt/OrkaLinux): a Linux distribution built on Debian 13 with KDE Plasma 6.
+- [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - a plain disc or a bootable one - and burns it to a CD, DVD or Blu-ray.
